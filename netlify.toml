@@ -1,0 +1,26 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/api.php"
+  to = "https://youmi.wuaze.com/api.php"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/uploads/*"
+  to = "https://youmi.wuaze.com/uploads/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/downloads/*"
+  to = "https://youmi.wuaze.com/downloads/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
